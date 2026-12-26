@@ -1,8 +1,8 @@
 {
- "key": "439aa321",
+ "key": "d05d1832",
  "stars": 0,
- "contributions": 7,
- "repos": 1,
+ "contributions": 10,
+ "repos": 2,
  "followers": 0,
  "languages": [],
  "days": [
@@ -112,7 +112,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 8,
     "day": 26,
     "today": true
    }
@@ -122,18 +122,17 @@
   "current": 1,
   "longest": 1
  },
- "pins": [
+ "pins": [],
+ "all": [
   {
-   "name": "Pouletss",
-   "url": "https://github.com/w93r/Pouletss",
+   "name": "w93r",
+   "url": "https://github.com/w93r/w93r",
    "text": "My GitHub profile",
    "fork": false,
    "stars": 0,
    "language": null,
    "topics": []
-  }
- ],
- "all": [
+  },
   {
    "name": "Pouletss",
    "url": "https://github.com/w93r/Pouletss",
