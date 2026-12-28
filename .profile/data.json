@@ -1,5 +1,5 @@
 {
- "key": "85bbc391",
+ "key": "dc301b91",
  "stars": 0,
  "contributions": 10,
  "repos": 2,
@@ -84,9 +84,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -95,7 +99,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 1
  },
  "pins": [],
